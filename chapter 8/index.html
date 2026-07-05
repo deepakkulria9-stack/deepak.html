@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform Example</title>
+
+    <style>
+        .container{
+            background-color: red;
+            height: 455px;
+        }
+
+        .box{
+            border: 2px solid black;
+            display: inline-block;
+            /* transform: translate(134px, 56px) rotate(45deg); */
+            /* transform-origin: 0; */
+            /* transform: scale(4, 7); */
+            /* transform: scaleX(8); */
+            /* transform: scaleY(8); */
+            /* transform: skew(0deg, 10deg); */
+
+        }
+        img{
+            /* width: 455px;
+            transition-property: width;
+            transition-duration: .1s;
+            transition-timing-function: ease-in; */
+            transition: width 0.1s ease-in, height 2s ease-out;
+
+        }
+    </style>
+</head>
+<body>
+
+    
+
+<div class="container">
+    <div class="box">
+        <img id="myImage"
+             src="https://cdn.pixabay.com/photo/2025/06/28/07/34/waterfall-9684883_1280.jpg"
+             width="300"
+             height="400">
+
+        <button id="btn">Toggle</button>
+    </div>
+</div>
+
+<script>
+const myImage = document.getElementById("myImage");
+const btn = document.getElementById("btn");
+
+myImage.style.width = "146px";
+myImage.style.height = "200px";
+
+btn.addEventListener("click", () => {
+    if (myImage.style.width === "146px") {
+        myImage.style.width = "546px";
+        myImage.style.height = "700px";
+    } else {
+        myImage.style.width = "146px";
+        myImage.style.height = "200px";
+    }
+});
+</script>
+
+</body>
+
+
+</html>
